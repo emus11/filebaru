@@ -1,0 +1,86 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #eef2f5; /* Light gray background */
+}
+
+/* The main container for the calculator */
+#calculator {
+    width: 100%;
+    max-width: 320px;
+    background-color: #ffffff; /* White background */
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* The display screen where numbers and results are shown */
+#display {
+    width: 100%;
+    height: 60px;
+    background-color: #f8fafc; /* Very light, off-white background */
+    border: 1px solid #cbd5e1; /* Light gray border */
+    border-radius: 8px;
+    text-align: right;
+    font-size: 2.5rem;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    color: #0f172a; /* Dark slate text color */
+    pointer-events: none; /* Prevents typing in the display */
+}
+
+/* The grid container for all the calculator buttons */
+#buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Creates a 4-column grid */
+    gap: 10px; /* Space between buttons */
+}
+
+/* Base styling for all buttons */
+button {
+    height: 60px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    background-color: #f1f5f9; /* Light gray for number buttons */
+    color: #334155;
+}
+
+/* Simple hover effect for all buttons */
+button:hover {
+    background-color: #e2e8f0; /* Slightly darker gray on hover */
+}
+
+/* Specific styling for the operator buttons (+, -, *, /) */
+.operator {
+    background-color: #f97316; /* Orange color for operators */
+    color: white;
+}
+
+.operator:hover {
+    background-color: #ea580c; /* Darker orange on hover */
+}
+
+/* Specific styling for the function buttons (C, DEL) */
+.function {
+    background-color: #64748b; /* Slate gray for functions */
+    color: white;
+}
+
+.function:hover {
+    background-color: #475569; /* Darker slate on hover */
+}
+
+/* Makes an element span two columns in the grid */
+.col-span-2 {
+    grid-column: span 2;
+}
